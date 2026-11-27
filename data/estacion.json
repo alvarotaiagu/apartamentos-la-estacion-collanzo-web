@@ -1,0 +1,52 @@
+{
+ "nota": "Datos del negocio, de ref/DATOS-ESTACION.md (2026-11-27). Lo que no está ahí no se inventa: va a PENDIENTES.md o se marca «por confirmar».",
+ "nombre": "Apartamentos Rurales La Estación",
+ "corto": "La Estación",
+ "registro": "AR0461",
+ "categoria": "Apartamento rural, 2 llaves",
+ "direccion": { "calle": "Ctra. General, 2", "cp": "33680", "pueblo": "Collanzo", "puebloAst": "Coḷḷanzo", "concejo": "Aller", "region": "Asturias" },
+ "contacto": {
+  "reservas": { "texto": "653 807 442", "tel": "+34653807442" },
+  "otro": { "texto": "629 455 022", "tel": "+34629455022" },
+  "correo": "alaestacion@gmail.com",
+  "instagram": "https://www.instagram.com/apartamentoslaestacion/",
+  "facebook": "https://www.facebook.com/apartamentoslaestacion",
+  "web": "https://www.apartamentoslaestacion.com/",
+  "turismo": "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/turismo-rural/apartamentos-rurales/la-estacion-cuerigo"
+ },
+ "cifras": { "apartamentos": 6, "plazas": 29, "supletorias": 12 },
+ "servicios": ["Aparcamiento", "Jardín"],
+ "minNoches": 2,
+ "tipos": [
+  { "id": "p2", "nombre": "Apartamento 1-2 personas", "corto": "1-2 personas", "personasMin": 1, "personas": 2, "desde": 58, "cuantos": 1 },
+  { "id": "p4", "nombre": "Apartamento 4 personas", "corto": "4 personas", "personasMin": 1, "personas": 4, "desde": 100, "cuantos": 2 },
+  { "id": "p6", "nombre": "Apartamento 6 personas", "corto": "6 personas", "personasMin": 1, "personas": 6, "desde": 140, "cuantos": 3 }
+ ],
+ "tiposNota": "Su web los vende en tres tipos; Turismo cuenta 3 de 4-6 plazas, 2 de 2-4 y 1 de 1-3. El reparto 1 / 2 / 3 es el encaje razonable, por confirmar.",
+ "preciosNota": "Precios «desde» de la portada de su web (58, 100 y 140 € la noche, mínimo 2 noches). En la página de cada apartamento salen otros: por confirmar cuál vale.",
+ "equipamiento": [
+  { "icono": "cocina", "nombre": "Cocina completa", "detalle": "Con microondas, nevera y vitrocerámica" },
+  { "icono": "menaje", "nombre": "Menaje completo", "detalle": "Vajilla, cubiertos y cacharros de cocina" },
+  { "icono": "sofa", "nombre": "Sofá cama", "detalle": "En el salón" },
+  { "icono": "tv", "nombre": "Televisión", "detalle": "En todos" },
+  { "icono": "wifi", "nombre": "Wifi", "detalle": "En todos" },
+  { "icono": "bano", "nombre": "Baño", "detalle": "Totalmente amueblados" }
+ ],
+ "temporadas": { "fuente": "Turismo Asturias (ficha AR0461)", "alta": [["11-01", "04-23"], ["06-15", "09-15"]] },
+ "estaciones": {
+  "orden": ["invierno", "primavera", "verano", "otono"],
+  "invierno": { "nombre": "Invierno", "desde": "12-21", "hasta": "03-20", "act": ["esqui"], "frase": "Esquí en Fuentes de Invierno y en San Isidro" },
+  "primavera": { "nombre": "Primavera", "desde": "03-21", "hasta": "06-20", "act": ["pesca", "senderismo", "escalada", "btt"], "frase": "Pesca en el coto del Aller, rutas hacia los picos y escalada en Pelúgano" },
+  "verano": { "nombre": "Verano", "desde": "06-21", "hasta": "09-22", "act": ["senderismo", "pesca", "escalada", "btt"], "frase": "Senderismo hasta los picos del límite con León, pesca y escalada" },
+  "otono": { "nombre": "Otoño", "desde": "09-23", "hasta": "12-20", "act": ["caza", "senderismo", "btt"], "frase": "Caza mayor en los cotos del concejo y BTT por pistas forestales" }
+ },
+ "actividades": {
+  "esqui": { "nombre": "Esquí", "texto": "Fuentes de Invierno y San Isidro, las dos estaciones de esquí más cercanas.", "foto": "esqui" },
+  "pesca": { "nombre": "Pesca", "texto": "Coto de pesca en Collanzo y Entrepeñas, en los ríos Aller y Braña.", "foto": "pesca" },
+  "senderismo": { "nombre": "Senderismo", "texto": "Rutas a los picos del límite con León: Estorbín, Tres Concejos, La Fitona y Pico Faro.", "foto": "senderismo" },
+  "escalada": { "nombre": "Escalada", "texto": "Escuela de escalada en caliza en Pelúgano." },
+  "btt": { "nombre": "BTT", "texto": "Pistas forestales del concejo de Aller." },
+  "caza": { "nombre": "Caza", "texto": "Caza mayor (jabalí, rebeco y venado) en los cotos del concejo." }
+ },
+ "larga": "Alquiler por meses: consultar."
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es" data-estacion="{{EST}}">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartamentos Rurales La Estación (Collanzo, Aller, Asturias). No encargada: en local, sin
+     publicar. Datos de su propia web y de Turismo Asturias (ref/DATOS-ESTACION.md). Se genera con construir.mjs:
+     editar index.src.html y partes/. -->
+<title>La Estación · Apartamentos rurales en Collanzo (Aller, Asturias)</title>
+<meta name="description" content="Seis apartamentos rurales y 29 plazas a la orilla del río Aller, en Collanzo, donde acaba la vía del tren. Abiertos todo el año: esquí en invierno, pesca y senderismo en primavera y verano, caza en otoño.">
+<meta property="og:title" content="La Estación · Cada estación, en Collanzo">
+<meta property="og:description" content="Seis apartamentos rurales a la orilla del río Aller, abiertos todo el año.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--sprite-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA «Cada estación»: sus ilustraciones de papel, calcadas en capas, en un solo paisaje con su edificio.
+       Sale la estación de hoy; el selector cambia de una a otra (sin JS, con #invierno… y :target) -->
+  <section class="portada" id="portada" aria-labelledby="t-portada">
+    <!--anclas-->
+    <div class="portada__cielo env">
+      <div class="portada__texto">
+        <h1 class="portada__tit" id="t-portada">Apartamentos rurales en Collanzo, para cada estación</h1>
+        <p class="portada__sub">Seis apartamentos y 29 plazas a la orilla del río Aller, en la montaña de Asturias. Abiertos todo el año.</p>
+      </div>
+      <nav class="sel" id="sel" aria-label="Estación del año">
+        <p class="sel__eti" id="sel-eti">Elige estación</p>
+        <div class="sel__ops" id="sel-ops">
+<!--selector-->
+        </div>
+      </nav>
+    </div>
+    <div class="escena" id="escena" data-modulo="portada">
+      <div class="escena__lienzo">
+<!--escena-->
+      </div>
+    </div>
+    <div class="suelo" id="suelo" aria-live="polite">
+      <div class="env suelo__in">
+<!--suelo-->
+      </div>
+    </div>
+  </section>
+
+  <!-- el año de un vistazo: solo en la versión sobria (dato en lugar de dibujo) -->
+  <section class="anio-sec" aria-label="Las cuatro estaciones">
+    <div class="env">
+<!--anio-->
+    </div>
+  </section>
+
+  <!-- 2. LA CASA: el edificio azul junto al río, en cifras -->
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+    <div class="env casa__in">
+      <figure class="casa__foto">
+        <img class="casa__img casa__img--rio" data-foto="casa-rio" alt="El edificio de La Estación: un bloque azul de cinco alturas con el río Aller delante, entre árboles" sizes="(max-width: 899px) 92vw, 52vw">
+        <img class="casa__img casa__img--nieve" data-foto="casa-nieve" alt="El edificio azul de La Estación nevado, con el río Aller delante y el monte blanco detrás" sizes="(max-width: 899px) 92vw, 52vw">
+        <figcaption><span class="casa__pie casa__pie--rio">En verano, desde la orilla del Aller.</span><span class="casa__pie casa__pie--nieve">En invierno, desde la misma orilla.</span> Fotos de la casa.</figcaption>
+      </figure>
+      <div class="casa__texto">
+        <h2 class="sec-tit" id="t-casa">Un edificio azul a la orilla del Aller</h2>
+        <p class="sec-sub">En la carretera general de Collanzo, con el río delante y el monte detrás. La vía del tren acaba a <span class="cifra">{{METROS}}</span> metros de la puerta (<span class="cifra">{{METROS_PIE}}</span> andando): Collanzo es la última estación de la línea.</p>
+<!--casa-cifras-->
+        <p class="casa__acc"><a class="enlace" href="#lugar">Ver la vía hasta la puerta</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. LOS APARTAMENTOS: tres tipos (ficha), lo que tienen todos y la galería por estancias -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+    <div class="env">
+      <h2 class="sec-tit" id="t-aptos">Tres tamaños de apartamento</h2>
+      <p class="sec-sub">Todos con cocina, salón con sofá cama y baño, totalmente amueblados. Elige cuántos sois.</p>
+      <div class="tipos">
+<!--tipos-->
+        <div class="tipos__fichas" id="fichas">
+<!--fichas-->
+        </div>
+      </div>
+      <div class="equipo">
+        <h3 class="sub-tit">Lo que tienen todos</h3>
+<!--equipamiento-->
+      </div>
+    </div>
+    <div class="env">
+      <h3 class="sub-tit galeria__tit">Por dentro</h3>
+<!--galeria-->
+    </div>
+  </section>
+
+  <!-- 4. ÚLTIMA PARADA: el 3D (módulo del agente Lugar 3D; aquí solo el hueco y su respaldo) -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+    <div class="env lugar__cab">
+      <h2 class="sec-tit" id="t-lugar">Última parada</h2>
+      <p class="sec-sub"><span class="cifra">{{KM_VIA}} km</span> de vía desde {{DESDE_VIA}}, valle del Aller arriba: <span class="cifra">{{PARADAS}}</span> paradas y el final de la línea en Collanzo, a <span class="cifra">{{METROS}}</span> metros de la puerta.</p>
+    </div>
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+  </section>
+
+  <!-- 5. QUÉ HACER, SEGÚN LA ESTACIÓN: sus actividades (sus iconos) y las salidas desde la puerta (OSRM) -->
+  <section class="que" id="que-hacer" aria-labelledby="t-que">
+    <div class="env">
+      <h2 class="sec-tit" id="t-que">Qué hacer <span class="que__est" id="que-est">en cada estación</span></h2>
+      <p class="sec-sub">Lo que cuentan en su web. Elige una actividad y abajo salen los sitios, con el tiempo desde la puerta.</p>
+<!--actividades-->
+      <h3 class="sub-tit salidas__tit" id="t-salidas">Desde la puerta</h3>
+<!--salidas-->
+    </div>
+  </section>
+
+  <!-- 6. RESERVAR: el simulador (ocupación simulada y marcada como tal) -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <div class="env">
+      <h2 class="sec-tit" id="t-reservar">Elige fechas</h2>
+      <p class="sec-sub">Ellos reservan por teléfono y por correo. Aquí ves cómo sería con un calendario: eliges apartamento y noches y sale el precio orientativo, con el mensaje listo para mandarles.</p>
+<!--reserva-->
+    </div>
+  </section>
+
+  <!-- 7. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/salidas.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

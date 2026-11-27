@@ -1,0 +1,30 @@
+/* La Estación · páginas legales y 404 (mismo papel, misma tinta, mismas letras) */
+.legal-cab { border-bottom: 1px solid var(--linea); }
+.legal-cab .env { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
+.legal-marca { display: block; }
+.legal-marca .marca__svg { height: 44px; width: auto; }
+.volver { font-weight: 500; }
+.legal { padding: 56px 0 80px; }
+.legal .env { max-width: 780px; }
+.legal h1 { font-size: clamp(2rem, 1.4rem + 2vw, 3rem); margin-bottom: 28px; }
+.legal h2 { font-size: 1.35rem; margin: 36px 0 12px; }
+.legal dl { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 8px 18px; margin: 0 0 18px; padding: 16px 0; border-top: 1.5px solid var(--texto); border-bottom: 1px solid var(--linea); }
+.legal dt { color: var(--texto-suave); }
+.legal dd { margin: 0; }
+.legal .aviso { background: color-mix(in srgb, var(--menta) 40%, var(--superficie)); padding: 12px 16px; border-radius: var(--radio); }
+.legal-pie { border-top: 1px solid var(--linea); padding: 24px 0 40px; }
+.legal-pie .env { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .7em 1.25em; border-radius: var(--radio); font: 600 1rem/1.1 var(--letra-texto); text-decoration: none; border: 1.5px solid transparent; }
+.btn--principal { background: var(--acento); color: var(--sobre-acento); }
+.btn--principal:hover { background: var(--acento-fuerte); color: var(--sobre-acento); }
+.btn--linea { color: var(--texto); border-color: currentColor; }
+.no-hay { min-height: 100svh; display: grid; place-items: center; }
+.no { max-width: 560px; padding: 40px var(--gutter); text-align: center; }
+.no__dibujo { display: flex; justify-content: center; margin-bottom: 20px; }
+.no__dibujo svg { width: min(380px, 90vw); height: auto; }
+.no h1 { font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); margin-bottom: 14px; }
+.no p { color: var(--texto-suave); }
+.no__acc { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+.estacion--invierno { --c-nieve: #EEF6F5; --c-monte: #C8E4E1; --c-rocas: #152C2E; --c-ladera: #FAFBFB; --c-arbol: #152C2E; --c-huella: #93AFAE; }
+:focus-visible { outline: 2.5px solid var(--foco); outline-offset: 3px; border-radius: 2px; }
+@media (max-width: 599px) { .legal dl { grid-template-columns: minmax(0, 1fr); } }

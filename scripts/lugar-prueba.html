@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prueba del módulo lugar · La Estación</title>
+<!-- Página de prueba del agente Lugar 3D (no es parte de la web). Solo el módulo, con variables de #lugar puestas a mano
+     (las de verdad las define Web en css/base.css). Servir la carpeta de la web en el 8988 y abrir
+     http://localhost:8988/scripts/lugar-prueba.html  (añadir ?fps, ?hora=09:20, ?fecha=2026-06-21, ?sin-webgl, ?ligera,
+     ?estacion=invierno). -->
+<style>
+  :root { --fondo: #F3F1EA; --texto: #1D1E1C; --texto-suave: #55574F; --linea: #D6D2C4; --menta: #BEE1DF; --tinta: #1D1E1C;
+          --letra-titular: Georgia, 'Times New Roman', serif; --letra-texto: system-ui, -apple-system, 'Segoe UI', sans-serif; --letra-cifras: system-ui, sans-serif;
+          --gutter: clamp(16px, 3.6vw, 48px); --ancho: 1320px; --cabecera: 0px; }
+  #lugar { --fondo: #1D1E1C; --superficie: #272926; --texto: #F1EFE8; --texto-suave: #B9B7AE; --linea: #3B3D38; --acento: #BEE1DF;
+           color-scheme: dark; background: var(--fondo); color: var(--texto); padding-top: 72px; padding-bottom: 48px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--letra-texto); line-height: 1.6; }
+  img, svg { display: block; max-width: 100%; } img { height: auto; }
+  .relleno { height: 110vh; display: grid; place-items: center; color: var(--texto-suave); }
+  #lugar > h2, #lugar > p { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); font-family: var(--letra-titular); }
+  #lugar > p { margin-bottom: 28px; font-family: var(--letra-texto); color: var(--texto-suave); }
+  .estaciones { position: fixed; z-index: 50; right: 8px; top: 8px; display: flex; gap: 4px; }
+  .estaciones button { font: 12px system-ui; padding: 4px 8px; }
+</style>
+<script>
+  // lo que hace js/ahora.js de Web (contrato): ?fecha=AAAA-MM-DD y ?hora=HH:MM, hora de Madrid
+  window.Estacion = window.Estacion || {};
+  if (!window.Estacion.ahora) window.Estacion.ahora = function () {
+    var q = new URLSearchParams(location.search), f = q.get('fecha'), h = q.get('hora');
+    if (!f && !h) return new Date();
+    var d = new Date(), y = f ? f : d.toISOString().slice(0, 10), hm = h || '12:00';
+    var guess = new Date(y + 'T' + hm + ':00Z');
+    var madrid = new Date(guess.toLocaleString('en-US', { timeZone: 'Europe/Madrid' })), utc = new Date(guess.toLocaleString('en-US', { timeZone: 'UTC' }));
+    return new Date(guess.valueOf() - (madrid - utc));
+  };
+  window.Estacion.deprueba = new URLSearchParams(location.search).has('hora') || new URLSearchParams(location.search).has('fecha');
+</script>
+<link rel="stylesheet" href="../css/lugar.css">
+<script src="../js/lugar.js" defer></script>
+</head>
+<body>
+  <div class="estaciones" aria-label="Estación del año (prueba del evento estacion:cambio)">
+    <button type="button" data-e="invierno">invierno</button><button type="button" data-e="primavera">primavera</button>
+    <button type="button" data-e="verano">verano</button><button type="button" data-e="otono">otoño</button>
+  </div>
+  <div class="relleno">(arriba: los apartamentos)</div>
+  <section id="lugar">
+    <h2>Última parada</h2>
+    <p>Texto de entrada de la sección (lo escribe Web).</p>
+    <div data-modulo="lugar"><div class="respaldo"><p>Respaldo de Web (sin JS): la vía de Moreda a Collanzo y sus paradas.</p></div></div>
+  </section>
+  <div class="relleno" id="despues">(abajo: qué hacer)</div>
+  <script>
+    addEventListener('DOMContentLoaded', function () {
+      var el = document.querySelector('[data-modulo="lugar"]'), q = new URLSearchParams(location.search);
+      var movimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.Estacion.estacion = q.get('estacion') || undefined;
+      window.__lugar = window.Estacion.lugar.montar(el, { movimiento: movimiento, densidad: q.has('ligera') ? 'ligera' : 'cargada', estacion: window.Estacion.estacion });
+      window.__lugar.listo.catch(function () { /* sin datos: se queda el respaldo */ });
+      document.querySelectorAll('.estaciones button').forEach(function (b) {
+        b.addEventListener('click', function () { window.Estacion.estacion = b.dataset.e; document.dispatchEvent(new CustomEvent('estacion:cambio', { detail: { estacion: b.dataset.e } })); });
+      });
+    });
+  </script>
+</body>
+</html>

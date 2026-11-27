@@ -1,0 +1,26 @@
+{
+ "nota": "Galería POR ESTANCIAS: el reparto por apartamento de su web es incoherente (la misma foto sale en dos tipos). Cuando la casa confirme qué foto es de qué apartamento, se rellena 'tipo' en cada una (p2, p4 o p6) y la galería puede filtrarse por tipo.",
+ "estancias": [
+  { "id": "salon", "nombre": "Salón y cocina", "fotos": [
+   { "foto": "salon-a", "fichero": "A.jpg", "tipo": null, "alt": "Salón con cocina abierta: mesa redonda de madera con cuatro sillas, sofá cama azul y cocina blanca al fondo" },
+   { "foto": "salon-n", "fichero": "N.jpg", "tipo": null, "alt": "Salón con dos butacas rojas, sofá azul oscuro y la cocina al fondo, con suelo de madera" },
+   { "foto": "salon-c", "fichero": "C.jpg", "tipo": null, "alt": "Salón con sofá oscuro y cojines, mesa baja y butacas junto a la ventana" },
+   { "foto": "salon-i", "fichero": "I.jpg", "tipo": null, "alt": "Mesa de comedor de madera clara frente a la cocina blanca con nevera" },
+   { "foto": "salon-e", "fichero": "E.jpg", "tipo": null, "alt": "Salón amplio con sofá, butaca roja, mesa baja y la cocina al fondo" },
+   { "foto": "cocina-b", "fichero": "B.jpg", "tipo": null, "alt": "Cocina blanca en línea con encimera de madera, microondas y vitrocerámica, junto a la mesa" }
+  ]},
+  { "id": "dormitorios", "nombre": "Dormitorios", "fotos": [
+   { "foto": "dorm-12", "fichero": "1-2personas.jpg", "tipo": null, "alt": "Dormitorio con cama de matrimonio con colcha verde estampada y un cuadro de tulipanes rojos" },
+   { "foto": "dorm-h", "fichero": "H.jpg", "tipo": null, "alt": "Dormitorio de matrimonio con cabecero oscuro, lamparitas de lectura y tres cuadros de montaña" },
+   { "foto": "dorm-d", "fichero": "D.jpg", "tipo": null, "alt": "Dormitorio con dos camas juntas, cabecero azul y un sofá cama blanco" },
+   { "foto": "dorm-f", "fichero": "F.jpg", "tipo": null, "alt": "Dormitorio con dos camas con colchas azules de flores y un armario de madera" },
+   { "foto": "dorm-g", "fichero": "G.jpg", "tipo": null, "alt": "Dormitorio con dos camas de madera, colchas azules y mesilla con lámpara" },
+   { "foto": "dorm-l", "fichero": "L.jpg", "tipo": null, "alt": "Dormitorio con dos camas con colchas verdes y azules a cuadros y una ventana" },
+   { "foto": "dorm-p", "fichero": "P.jpg", "tipo": null, "alt": "Dormitorio abuhardillado con dos camas de colcha verde y mesillas de madera" }
+  ]},
+  { "id": "banos", "nombre": "Baños", "fotos": [
+   { "foto": "bano-k", "fichero": "K.jpg", "tipo": null, "alt": "Baño con lavabo de pie, espejo, estantería de madera y suelo de baldosa azul" },
+   { "foto": "bano-2253", "fichero": "IMG_2253.jpg", "tipo": null, "alt": "Baño con lavabo, inodoro y estantería de madera, paredes blancas y azules y ventana" }
+  ]}
+ ]
+}

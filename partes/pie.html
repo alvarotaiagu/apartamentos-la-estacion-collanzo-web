@@ -1,0 +1,56 @@
+<!-- ============ pie: el objeto se completa. La portada enseña una estación; el pie, el año entero en el mismo paisaje
+     (las cuatro, una al lado de otra, con su edificio) ============ -->
+<footer class="pie" id="pie">
+  <div class="pie__anio" id="pie-anio">
+<!--pie-escena-->
+  </div>
+  <div class="env">
+    <div class="pie__cab">
+<!--logo-pie-->
+      <p class="pie__frase">Seis apartamentos en Collanzo, abiertos las cuatro estaciones.</p>
+    </div>
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p><!--pie-donde--></p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><!--pie-contacto--></p>
+      </div>
+      <div>
+        <h2 class="pie__h">La casa</h2>
+        <p><a href="#apartamentos">Los apartamentos</a><br><a href="#que-hacer">Qué hacer</a><br><a href="#reservar">Ver fechas</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Síguelos</h2>
+        <p><!--pie-redes--></p>
+      </div>
+    </div>
+<!--creditos-->
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p><!--pie-titular--></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--principal" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el foco del teclado: la cumbre del logo sobre lo enfocado (lo coloca main.js) -->
+<svg class="foco-cumbre" id="foco-cumbre" aria-hidden="true" focusable="false"><path class="foco-cumbre__marco"/><path class="foco-cumbre__pico"/></svg>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="estacion" aria-pressed="true">Cada estación</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->

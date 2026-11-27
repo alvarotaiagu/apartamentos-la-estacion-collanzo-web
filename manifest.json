@@ -1,0 +1,21 @@
+{
+ "name": "La Estación · Apartamentos rurales en Collanzo",
+ "short_name": "La Estación",
+ "lang": "es",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#F3F4F1",
+ "theme_color": "#1D1E1C",
+ "icons": [
+  {
+   "src": "marca/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "marca/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

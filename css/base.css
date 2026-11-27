@@ -1,0 +1,73 @@
+/* La Estación · variables comunes (contrato con Lugar 3D: Lugar solo las LEE) y lo básico.
+   Un solo sistema de color: papel claro, la tinta negra de su logo, la menta de su montaña y un ACENTO que cambia con la
+   estación elegida en la portada (html[data-estacion]). Contrastes comprobados con scripts/paleta.mjs (WCAG 2 para el
+   mínimo, APCA para elegir el texto sobre el acento). #lugar es una sección oscura: dentro se redefinen las de texto. */
+:root {
+  --fondo: #F4F5F2;            /* papel, el blanco frío de sus ilustraciones */
+  --fondo-2: #E8ECE8;          /* tramo alterno */
+  --superficie: #FBFCFA;       /* cajas */
+  --texto: #1D1E1C;            /* el negro de su logo */
+  --texto-suave: #4A514E;
+  --tinta: #1D1E1C;
+  --menta: #BEE1DF;            /* la montaña del logo: superficie y filete, nunca texto sobre claro */
+  --menta-texto: #2B6762;      /* la menta oscurecida (mismo matiz) para texto y enlaces sobre claro */
+  --bosque: #04291F;
+  --rojo: #C3505A;             /* tejados, mochila y ciervo */
+  --azul: #70ADB0;             /* el azul de su edificio */
+  --linea: #C5CDC9;
+  --acento: #2D6670;           /* cambia con la estación (abajo) */
+  --acento-fuerte: #22525A;
+  --sobre-acento: #FBFCFA;
+  --foco: var(--acento);
+  --rojo-texto: #A0323C;       /* el rojo como texto (avisos) sobre el papel */
+  --letra-titular: "Source Serif 4", "Serif reserva", Georgia, serif;
+  --letra-texto: "Host Grotesk", "Grotesk reserva", Arial, sans-serif;
+  --letra-cifras: "Source Serif 4", "Serif reserva", Georgia, serif;
+  --cabecera: 68px;
+  --radio: 3px;                /* una sola esquina en toda la web: papel con el canto apenas gastado */
+  --ancho: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --ease: cubic-bezier(.22, .9, .24, 1);
+}
+/* el acento de cada estación (tinta de su paleta, oscurecida hasta 6:1 o más sobre el papel) */
+html[data-estacion="invierno"] { --acento: #2D6670; --acento-fuerte: #22525A; }
+html[data-estacion="primavera"] { --acento: #2A6550; --acento-fuerte: #1E4F3E; }
+html[data-estacion="verano"] { --acento: #4B6A22; --acento-fuerte: #3A5419; }
+html[data-estacion="otono"] { --acento: #9A4426; --acento-fuerte: #7C351D; }
+
+/* la sección oscura del 3D (y lo que vaya sobre negro) */
+.oscuro, #lugar {
+  --fondo: #1D1E1C;
+  --fondo-2: #232522;
+  --superficie: #272926;
+  --texto: #EEF0EC;
+  --texto-suave: #B7BEBA;
+  --tinta: #EEF0EC;
+  --menta-texto: #BEE1DF;
+  --linea: #3E423E;
+  --acento: #9FCFCB;
+  --acento-fuerte: #BEE1DF;
+  --sobre-acento: #1D1E1C;
+  --foco: #BEE1DF;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 1.0625rem/1.6 var(--letra-texto); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: var(--menta-texto); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--texto); }
+h1, h2, h3, h4 { font-family: var(--letra-titular); font-weight: 650; line-height: 1.08; margin: 0; letter-spacing: -.012em; text-wrap: balance; }
+p { margin: 0 0 1em; }
+button { font: inherit; color: inherit; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: lining-nums tabular-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.env { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--tinta); color: var(--fondo); padding: 10px 14px; border-radius: var(--radio); }
+.saltar:focus { top: 12px; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

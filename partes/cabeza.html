@@ -1,0 +1,43 @@
+<!-- script bloqueante: clase «js», la estación de hoy ANTES de pintar (sin salto de una estación a otra), entrar siempre
+     arriba (checklist 12), ?sin-webgl y el mando de maqueta. La lógica completa de fechas está en js/ahora.js. -->
+<script>
+(function (d, w) {
+  var h = d.documentElement;
+  h.classList.add('js');
+  w.Estacion = w.Estacion || {};
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  if (!location.hash || /^#(invierno|primavera|verano|otono)$/.test(location.hash)) w.scrollTo(0, 0);
+  try {
+    var q = new URLSearchParams(location.search), f = q.get('fecha'), m, dd, mf = f && /^(\d{4})-(\d{2})-(\d{2})$/.exec(f);
+    if (mf) { m = +mf[2]; dd = +mf[3]; }
+    else { var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', month: 'numeric', day: 'numeric' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; }); m = p.month; dd = p.day; }
+    var x = m * 100 + dd;
+    var est = x >= 1221 || x <= 320 ? 'invierno' : x <= 620 ? 'primavera' : x <= 922 ? 'verano' : 'otono';
+    var hs = /^#(invierno|primavera|verano|otono)$/.exec(location.hash);
+    h.setAttribute('data-hoy', est);
+    h.setAttribute('data-estacion', hs ? hs[1] : est);
+    if (q.has('sin-webgl')) h.classList.add('sin-webgl');
+    // MANDO DE MAQUETA (no viaja al cliente): solo con ?revision
+    if (q.has('revision')) {
+      h.classList.add('revision');
+      if (q.get('densidad') === 'sobria') h.classList.add('densidad-sobria');
+    }
+    // fin del MANDO DE MAQUETA
+  } catch (e) {}
+})(document, window);
+</script>
+<link rel="preload" href="fuentes/source-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/lugar.css">
+<link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="marca/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="marca/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#F4F5F2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">

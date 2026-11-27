@@ -1,0 +1,277 @@
+[
+ {
+  "nombre": "casa-rio",
+  "ancho": 1300,
+  "alto": 870,
+  "anchos": [
+   640,
+   960,
+   1300
+  ],
+  "fuente": "DSC_0073.jpg",
+  "nitidez": 0.788
+ },
+ {
+  "nombre": "casa-nieve",
+  "ancho": 1134,
+  "alto": 1134,
+  "anchos": [
+   560,
+   860,
+   1134
+  ],
+  "fuente": "image3-peq.jpg",
+  "nitidez": 0.857
+ },
+ {
+  "nombre": "casa-turismo",
+  "ancho": 708,
+  "alto": 449,
+  "anchos": [
+   708
+  ],
+  "fuente": "turismoasturias-AR0461_1.jpg",
+  "nitidez": 0.901
+ },
+ {
+  "nombre": "esqui",
+  "ancho": 800,
+  "alto": 450,
+  "anchos": [
+   480,
+   800
+  ],
+  "fuente": "Fuentes.jpeg",
+  "nitidez": 0.621
+ },
+ {
+  "nombre": "senderismo",
+  "ancho": 1200,
+  "alto": 900,
+  "anchos": [
+   480,
+   800,
+   1200
+  ],
+  "fuente": "Caminantes.jpeg",
+  "nitidez": 0.73
+ },
+ {
+  "nombre": "pesca",
+  "ancho": 800,
+  "alto": 457,
+  "anchos": [
+   480,
+   800
+  ],
+  "fuente": "AL22.jpg",
+  "nitidez": 0.619
+ },
+ {
+  "nombre": "prados",
+  "ancho": 1200,
+  "alto": 900,
+  "anchos": [
+   480,
+   800,
+   1200
+  ],
+  "fuente": "Vaques-1.jpeg",
+  "nitidez": 0.705
+ },
+ {
+  "nombre": "salon-a",
+  "ancho": 1600,
+  "alto": 781,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "A.jpg",
+  "nitidez": 0.856
+ },
+ {
+  "nombre": "salon-n",
+  "ancho": 1600,
+  "alto": 734,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "N.jpg",
+  "nitidez": 0.737
+ },
+ {
+  "nombre": "salon-c",
+  "ancho": 1600,
+  "alto": 859,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "C.jpg",
+  "nitidez": 0.859
+ },
+ {
+  "nombre": "salon-i",
+  "ancho": 1600,
+  "alto": 721,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "I.jpg",
+  "nitidez": 0.787
+ },
+ {
+  "nombre": "salon-e",
+  "ancho": 1600,
+  "alto": 653,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "E.jpg",
+  "nitidez": 0.74
+ },
+ {
+  "nombre": "cocina-b",
+  "ancho": 1600,
+  "alto": 721,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "B.jpg",
+  "nitidez": 0.72
+ },
+ {
+  "nombre": "dorm-12",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "1-2personas.jpg",
+  "nitidez": 0.827
+ },
+ {
+  "nombre": "dorm-h",
+  "ancho": 1600,
+  "alto": 1032,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "H.jpg",
+  "nitidez": 0.843
+ },
+ {
+  "nombre": "dorm-d",
+  "ancho": 1600,
+  "alto": 915,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "D.jpg",
+  "nitidez": 0.89
+ },
+ {
+  "nombre": "dorm-f",
+  "ancho": 1600,
+  "alto": 910,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "F.jpg",
+  "nitidez": 0.827
+ },
+ {
+  "nombre": "dorm-g",
+  "ancho": 1600,
+  "alto": 1028,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "G.jpg",
+  "nitidez": 0.942
+ },
+ {
+  "nombre": "dorm-l",
+  "ancho": 1600,
+  "alto": 952,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "L.jpg",
+  "nitidez": 0.919
+ },
+ {
+  "nombre": "dorm-p",
+  "ancho": 1600,
+  "alto": 835,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "P.jpg",
+  "nitidez": 0.715
+ },
+ {
+  "nombre": "bano-k",
+  "ancho": 1417,
+  "alto": 1890,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1417
+  ],
+  "fuente": "K.jpg",
+  "nitidez": 0.83
+ },
+ {
+  "nombre": "bano-2253",
+  "ancho": 1600,
+  "alto": 2133,
+  "anchos": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "fuente": "IMG_2253.jpg",
+  "nitidez": 0.765
+ }
+]

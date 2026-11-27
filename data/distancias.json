@@ -1,0 +1,352 @@
+{
+ "fuente": "OSRM (router.project-osrm.org en coche; routing.openstreetmap.de a pie); datos de © colaboradores de OpenStreetMap, ODbL",
+ "fecha": "2026-11-27",
+ "nota": "Tiempos de OSRM con velocidades teóricas, sin tráfico ni paradas: orientativos. snap = metros del punto pedido a la carretera.",
+ "casa": {
+  "lat": 43.1251723,
+  "lon": -5.5651793,
+  "de": "data/lugar-via.json"
+ },
+ "orden": [
+  "fuentes",
+  "sanisidro",
+  "peluganu",
+  "entrepenas",
+  "estorbin",
+  "tresconcejos",
+  "fitona",
+  "faro",
+  "estacion",
+  "cabanaquinta",
+  "mieres",
+  "oviedo",
+  "gijon",
+  "aeropuerto"
+ ],
+ "sitios": {
+  "fuentes": {
+   "nombre": "Fuentes de Invierno",
+   "tipo": "Estación de esquí (acceso)",
+   "act": [
+    "esqui"
+   ],
+   "modo": "coche",
+   "suWeb": 17,
+   "osm": "node/6192528930",
+   "osmNombre": "Accesos a Fuentes de Invierno",
+   "lat": 43.06382,
+   "lon": -5.39488,
+   "recta": 15.42,
+   "rumbo": 116,
+   "km": 19.6,
+   "metros": 19622,
+   "min": 19,
+   "carreteras": [
+    "AS-112"
+   ],
+   "snap": [
+    13,
+    7
+   ]
+  },
+  "sanisidro": {
+   "nombre": "San Isidro",
+   "tipo": "Estación de esquí (puerto de San Isidro)",
+   "act": [
+    "esqui"
+   ],
+   "modo": "coche",
+   "suWeb": 20,
+   "osm": "node/4416677341",
+   "osmNombre": "Puerto de San Isidro",
+   "lat": 43.0654,
+   "lon": -5.38623,
+   "recta": 15.98,
+   "rumbo": 115,
+   "ele": 1521,
+   "km": 20,
+   "metros": 19966,
+   "min": 19,
+   "carreteras": [
+    "AS-112"
+   ],
+   "snap": [
+    13,
+    0
+   ]
+  },
+  "peluganu": {
+   "nombre": "Pelúgano",
+   "tipo": "Escuela de escalada en caliza",
+   "act": [
+    "escalada"
+   ],
+   "modo": "coche",
+   "suWeb": 8,
+   "osm": "node/2372792784",
+   "osmNombre": "Pelúgano",
+   "lat": 43.15136,
+   "lon": -5.5834,
+   "recta": 3.27,
+   "rumbo": 333,
+   "km": 6.3,
+   "metros": 6291,
+   "min": 7,
+   "carreteras": [
+    "AS-112",
+    "AE-5"
+   ],
+   "snap": [
+    13,
+    17
+   ]
+  },
+  "entrepenas": {
+   "nombre": "Entrepeñas",
+   "tipo": "Coto de pesca de Collanzo y Entrepeñas",
+   "act": [
+    "pesca"
+   ],
+   "modo": "coche",
+   "suWeb": 1.5,
+   "osm": "node/2371409883",
+   "osmNombre": "Entrepeñas",
+   "lat": 43.14199,
+   "lon": -5.57902,
+   "recta": 2.18,
+   "rumbo": 329,
+   "ele": 490,
+   "km": 2.4,
+   "metros": 2364,
+   "min": 2,
+   "carreteras": [
+    "AS-112"
+   ],
+   "snap": [
+    13,
+    17
+   ]
+  },
+  "estorbin": {
+   "nombre": "Estorbín de Valverde",
+   "tipo": "Pico, en el límite con León",
+   "act": [
+    "senderismo"
+   ],
+   "modo": "recta",
+   "osm": "node/1260553779",
+   "osmNombre": "Estorbín de Valverde",
+   "lat": 43.04451,
+   "lon": -5.65009,
+   "recta": 11.31,
+   "rumbo": 218,
+   "ele": 2115,
+   "eleWeb": 2115
+  },
+  "tresconcejos": {
+   "nombre": "Pico Tres Concejos",
+   "tipo": "Pico, en el límite con León",
+   "act": [
+    "senderismo"
+   ],
+   "modo": "recta",
+   "osm": "node/1260543084",
+   "osmNombre": "Pico Tres Concejos",
+   "lat": 43.05683,
+   "lon": -5.6884,
+   "recta": 12.56,
+   "rumbo": 233,
+   "ele": 2014,
+   "eleWeb": 2020
+  },
+  "fitona": {
+   "nombre": "La Fitona",
+   "tipo": "Pico, en el límite con León",
+   "act": [
+    "senderismo"
+   ],
+   "modo": "recta",
+   "osm": "node/705055741",
+   "osmNombre": "La Fitona",
+   "lat": 43.02811,
+   "lon": -5.51352,
+   "recta": 11.58,
+   "rumbo": 159,
+   "ele": 2041,
+   "eleWeb": 2040
+  },
+  "faro": {
+   "nombre": "Pico Faro",
+   "tipo": "Pico, en el límite con León (en OSM, «Pico Peñas del Faro»)",
+   "act": [
+    "senderismo"
+   ],
+   "modo": "recta",
+   "osm": "node/1250018922",
+   "osmNombre": "Pico Peñas del Faro",
+   "lat": 43.02124,
+   "lon": -5.49372,
+   "recta": 12.93,
+   "rumbo": 153,
+   "ele": 2112,
+   "eleWeb": 2110
+  },
+  "estacion": {
+   "nombre": "Estación de Collanzo",
+   "tipo": "Tren de cercanías, final de la línea",
+   "act": [
+    "tren"
+   ],
+   "modo": "pie",
+   "osm": "node/30550675",
+   "osmNombre": "Collanzo",
+   "lat": 43.12408,
+   "lon": -5.56632,
+   "recta": 0.15,
+   "rumbo": 217,
+   "km": 0.2,
+   "metros": 225,
+   "min": 3,
+   "carreteras": [],
+   "snap": [
+    13,
+    21
+   ]
+  },
+  "cabanaquinta": {
+   "nombre": "Cabañaquinta",
+   "tipo": "Capital del concejo de Aller",
+   "act": [
+    "llegar"
+   ],
+   "modo": "coche",
+   "osm": "node/2371212103",
+   "osmNombre": "Cabañaquinta",
+   "lat": 43.16173,
+   "lon": -5.62346,
+   "recta": 6.24,
+   "rumbo": 311,
+   "km": 7.1,
+   "metros": 7145,
+   "min": 7,
+   "carreteras": [
+    "AS-112",
+    "AS-386"
+   ],
+   "snap": [
+    13,
+    4
+   ]
+  },
+  "mieres": {
+   "nombre": "Mieres",
+   "tipo": "Ciudad",
+   "act": [
+    "llegar"
+   ],
+   "modo": "coche",
+   "osm": "node/30789582",
+   "osmNombre": "Mieres",
+   "lat": 43.24882,
+   "lon": -5.77225,
+   "recta": 21.7,
+   "rumbo": 309,
+   "ele": 199,
+   "km": 29.8,
+   "metros": 29809,
+   "min": 30,
+   "carreteras": [
+    "AS-112",
+    "A-66",
+    "MI-2"
+   ],
+   "snap": [
+    13,
+    19
+   ]
+  },
+  "oviedo": {
+   "nombre": "Oviedo",
+   "tipo": "Ciudad",
+   "act": [
+    "llegar"
+   ],
+   "modo": "coche",
+   "osm": "node/493395619",
+   "osmNombre": "Oviedo",
+   "lat": 43.36186,
+   "lon": -5.84836,
+   "recta": 34.91,
+   "rumbo": 319,
+   "ele": 231,
+   "km": 47,
+   "metros": 46951,
+   "min": 41,
+   "carreteras": [
+    "AS-112",
+    "A-66",
+    "O-12"
+   ],
+   "snap": [
+    13,
+    16
+   ]
+  },
+  "gijon": {
+   "nombre": "Gijón",
+   "tipo": "Ciudad y playa",
+   "act": [
+    "llegar"
+   ],
+   "modo": "coche",
+   "osm": "node/529391484",
+   "osmNombre": "Gijón",
+   "lat": 43.54494,
+   "lon": -5.66275,
+   "recta": 47.34,
+   "rumbo": 350,
+   "ele": 7,
+   "km": 68,
+   "metros": 67964,
+   "min": 55,
+   "carreteras": [
+    "AS-112",
+    "A-66",
+    "AS-I"
+   ],
+   "snap": [
+    13,
+    43
+   ]
+  },
+  "aeropuerto": {
+   "nombre": "Aeropuerto de Asturias",
+   "tipo": "Aeropuerto",
+   "act": [
+    "llegar"
+   ],
+   "modo": "coche",
+   "osm": "way/35951935",
+   "osmNombre": "Aeropuerto de Asturias",
+   "lat": 43.5616,
+   "lon": -6.03307,
+   "recta": 61.54,
+   "rumbo": 322,
+   "ele": 127,
+   "km": 94.5,
+   "metros": 94469,
+   "min": 73,
+   "carreteras": [
+    "AS-112",
+    "A-66",
+    "A-66R",
+    "A-8",
+    "AI-82"
+   ],
+   "snap": [
+    13,
+    226
+   ]
+  }
+ }
+}
